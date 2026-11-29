@@ -1,5 +1,4 @@
-- hosts: localhost
-  connection: local
+- hosts: workstation
   tasks:
     - name: Install desktop packages
       become: true
