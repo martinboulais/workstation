@@ -1,0 +1,18 @@
+{
+    "policies": {
+      "Preferences": {
+        "sidebar.revamp": {
+          "Value": true,
+          "Status": "default"
+        },
+        "sidebar.verticalTabs": {
+          "Value": true,
+          "Status": "default"
+        },
+        "extensions.activeThemeID": {
+          "Value": "firefox-compact-dark@mozilla.org",
+          "Status": "user"
+        }
+      }
+    }
+}

@@ -31,6 +31,9 @@
           - ttf-firacode-nerd
           - feh
 
+          # Common softwares
+          - firefox
+
         state: present
 
     - name: Deploy system-wide configuration
