@@ -18,11 +18,19 @@ export EDITOR="$VISUAL"
 alias vi='vim'
 
 # Git
+# Enable autocompletion
+if [[ -f /usr/share/bash-completion/completions/git ]]; then
+   source /usr/share/bash-completion/completions/git
+fi
+
+# Aliases
 alias gst='git status'
 alias gtr='git log --graph --all --oneline --max-count=25'
 
 alias gco='git checkout'
+__git_complete gco _git_checkout
 alias gcb='git checkout -b'
+__git_complete gcb _git_checkout
 
 alias gal='git add *'
 alias gcm='git commit -m'
@@ -32,4 +40,6 @@ alias gfp='git fetch -p'
 alias gpf='git push --force-with-lease'
 
 alias gre='git rebase'
+__git_complete gre _git_rebase
 alias gri='git rebase -i'
+__git_complete gri _git_rebase
